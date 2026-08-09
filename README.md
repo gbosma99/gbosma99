@@ -9,7 +9,7 @@
 
 - 📄 Learn more about my experiences [https://www.linkedin.com/in/grace-bosma/](https://www.linkedin.com/in/grace-bosma/)
 
-<h3 align="left">Connect with me:[https://www.linkedin.com/in/grace-bosma/](https://www.linkedin.com/in/grace-bosma/)</h3>
+<h3 align="left">Connect with me:</h3>(https://www.linkedin.com/in/grace-bosma/)
 <p align="left">
 </p>
 
