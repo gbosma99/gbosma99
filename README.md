@@ -11,7 +11,7 @@
 
 ## About Me
 
-I work in SAP Supply Chain Data Excellence, where I manage material master data, goods receipt processes, and shelf life configuration to keep supply chain operations running cleanly. I'm currently pursuing a master's in Business Analytics and Global Supply Chain Management at Purdue, where I'm layering AI and predictive analytics skills — Python, machine learning, and data visualization — on top of my operational SAP background. I'm most interested in the space where the two meet: using predictive models and unsupervised learning to turn transactional supply chain and workforce data into decisions, rather than just reports. I bring a practitioner's lens to analytics — I care about tying a model's output back to a concrete business decision, not just to accuracy metrics.
+I work in SAP Supply Chain Data Excellence at PepsiCo, where I support supply chain operations projects. I'm currently pursuing a master's in Business Analytics and Global Supply Chain Management at Purdue, where I'm layering AI and predictive analytics skills — Python, machine learning, and data visualization — on top of my operational SAP background. I'm most interested in the space where business and analytics meet: using data to accurately make decisions and solve problems. I bring a practitioner's lens to analytics — I care about tying a model's output back to a concrete business decision, not just to accuracy metrics.
 
 ---
 
@@ -19,8 +19,8 @@ I work in SAP Supply Chain Data Excellence, where I manage material master data,
 
 | Degree | Institution | Year |
 |--------|-------------|------|
-| M.S. Business Analytics & Global Supply Chain Management | Purdue University, Mitch Daniels School of Business | In Progress |
-| B.S./B.A. [Your Undergraduate Degree] | [Your Undergraduate Institution] | [Year] |
+| M.S. Business Analytics & Graduate Certificate in Global Supply Chain Management | Purdue University, Mitch Daniels School of Business | 2027 |
+| B.S. Marketing, General Management | Purdue University, School of Management | 2022 |
 
 ---
 
@@ -60,8 +60,7 @@ Conducted a predictive regression analysis of audio features vs. track popularit
 **Skills:** Python · pandas · scikit-learn · Data Visualization
 [![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](YOUR_REPO_LINK)
 
-### SAP Material Master & Shelf Life Configuration
-Resolved SAP shelf life shortfall errors by calculating correct Date of Manufacture (DOM) and Shelf Life Expiration Date (SLED) values using material master fields (MARA/MARC, MHDRZ, MHDHB, IPRKZ) to pass minimum remaining shelf life checks in goods receipt processes.
+### SAP Material Master 
 **Skills:** SAP · Material Master Data · Supply Chain Operations
 
 ---
