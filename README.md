@@ -1,17 +1,15 @@
 <h1 align="center">Hi 👋, I'm Grace Bosma</h1>
-<h3 align="center">A business analyst solving problems with data</h3>
+<h3 align="center">A business analyst who loves solving problems with data</h3>
 
 - 🔭 I’m currently working in **SAP Supply Chain Data Excellence**
 
 - 🌱 I’m currently learning **AI**
 
-- I'm currently studying **Business Analytics**
+- I'm working toward a masters in **Business Analytics and Global Supply Chain Management**
 
-- 📫 How to reach me **gbosma99@gmail.com**
+- 📄 Learn more about my experiences [https://www.linkedin.com/in/grace-bosma/](https://www.linkedin.com/in/grace-bosma/)
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/grace-bosma/](https://www.linkedin.com/in/grace-bosma/)
-
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me:[https://www.linkedin.com/in/grace-bosma/](https://www.linkedin.com/in/grace-bosma/)</h3>
 <p align="left">
 </p>
 
