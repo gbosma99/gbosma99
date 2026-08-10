@@ -50,18 +50,23 @@ I work in SAP Supply Chain Data Excellence at PepsiCo, where I support supply ch
 
 ## 📂 Projects
 
-### Employee Attrition Segmentation — K-Means Clustering
-Built an interactive Dash/Plotly application applying K-Means clustering to IBM's employee attrition dataset (1,470 records) to uncover natural workforce segments and their attrition rates, supporting proactive HR retention planning instead of reactive exit-interview analysis. Includes Elbow Method and Silhouette Score evaluation to justify the chosen number of clusters, full cluster profiling, and a scenario simulator that assigns a hypothetical employee to the closest existing segment.
-**Skills:** Python · pandas · scikit-learn · Dash · Plotly
-[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](YOUR_REPO_LINK)
+### NovaRetail Customer Intelligence Dashboard
+Interactive, executive-facing BI dashboard analyzing customer transaction data — revenue drivers, segment performance, and retention risk, with automated data-quality checks and auto-generated business insights.
+**Skills:** Python · Streamlit · Plotly · pandas
+[![View Repo](https://img.shields.io/badge/View_Repo-1a1a2e?style=for-the-badge)](https://github.com/gbosma99/NovaRetail)
 
-### Spotify Track Popularity — Predictive Regression & Clustering
-Conducted a predictive regression analysis of audio features vs. track popularity on Spotify's ~114K track dataset, framed around A&R and music production decision-making. Supported by correlation analysis and unsupervised clustering comparing audio-feature-based groupings to Spotify's own genre taxonomy.
-**Skills:** Python · pandas · scikit-learn · Data Visualization
-[![View Project](https://img.shields.io/badge/View_Project-1a1a2e?style=for-the-badge)](YOUR_REPO_LINK)
+### Spotify Track Popularity — Predictive Regression & Clustering (Team Project)
+Team project analyzing Spotify's ~114K track dataset to predict track popularity from audio features, framed around A&R and production decision-making, with supporting clustering analysis.
+**Skills:** Python · pandas · scikit-learn · Prompt Engineering
+[![View Repo](https://img.shields.io/badge/View_Repo-1a1a2e?style=for-the-badge)](https://github.com/gbosma99/mgmt-59000-ai-business-analytics-team5)
 
-### SAP Material Master 
-**Skills:** SAP · Material Master Data · Supply Chain Operations
+### BirthStats — CDC Natality Data Analysis
+Data analytics app exploring CDC provisional 2025 natality statistics.
+**Skills:** Python · pandas · Data Visualization
+[![View Repo](https://img.shields.io/badge/View_Repo-1a1a2e?style=for-the-badge)](https://github.com/gbosma99/BirthStats)
+
+### SAP Supply Chain Process Excellence
+**Skills:** SAP · Material Master Data · Supply Chain Operations * Excel
 
 ---
 
